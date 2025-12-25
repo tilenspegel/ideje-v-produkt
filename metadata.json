@@ -1,0 +1,8 @@
+{
+  "name": "Iskra - Orodje za Razširitev Idej",
+  "description": "Zasebno orodje za upravljanje idej, ki uporablja umetno inteligenco za povezovanje in razširjanje vaših misli v slovenskem jeziku.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
